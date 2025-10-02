@@ -1,0 +1,5 @@
+body { background: #f8f9fa; }
+.container { max-width: 900px; }
+#resultArea .card { border-radius: 8px; }
+#resultArea .card-header { background: #fff; }
+table.table-sm th, table.table-sm td { padding: .4rem .6rem; }
